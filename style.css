@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Lexend, sans-serif;
+}
+
+body{
+    background-color: #272757;
+}
+
+header{
+    background-color: #000435;
+    color: #f4f5f1;
+    font-family: sans-serif;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.4);
+    margin: 0;
+    padding: 15px;
+    font-size: large;
+}
+
+header h1{
+    font-size: 3rem;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    transition: 0.4s;
+}
+
+nav ul li a:hover{
+    color: blue;
+    cursor: pointer;
+}
+
+nav ul{
+    display: flex inline;
+    gap: 30px;
+}
+
+nav ul li{
+    list-style: none;
+}
+.container{
+    margin: 20px;
+    padding: 20px;
+    background-color: #000435;
+    color: #f4f5f1;
+    border-radius: 8px;
+    
+    box-shadow: 0 5px 10px rgba(0,0,0,0.4);
+}
+.espaco{
+    
+     margin: 20px;
+    padding: 20px;
+    background-color: #000435;
+    color: #f4f5f1;
+    justify-items: center;
+}
+
+.conteudo{
+    display: flex inline;
+}
+
+img{
+    height: 350px;
+    border-radius: 3px;
+    padding: 20px;
+}
+iframe, .video{
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+   
+    width: 640px;
+    height: 360px;
+}
